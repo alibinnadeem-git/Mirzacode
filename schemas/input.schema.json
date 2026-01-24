@@ -1,0 +1,29 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "TaxCalculatorInput",
+  "type": "object",
+  "properties": {
+    "year": { "type": "integer", "minimum": 2000 },
+    "state": { "type": "string", "pattern": "^[A-Z]{2}$" },
+    "city": { "type": "string" },
+    "filing_status": { "type": "string", "enum": ["single", "mfj", "mfs", "hoh"] },
+    "w2_wages": { "type": "number", "minimum": 0 },
+    "w2_withholding_federal": { "type": "number", "minimum": 0 },
+    "w2_withholding_state": { "type": "number", "minimum": 0 },
+    "w2_withholding_fica": { "type": "number", "minimum": 0 },
+    "1099_gross": { "type": "number", "minimum": 0 },
+    "1099_business_expenses": { "type": "number", "minimum": 0 },
+    "other_income": { "type": "number" },
+    "above_the_line_deductions": { "type": "number", "minimum": 0 },
+    "itemized_deductions": { "type": "number", "minimum": 0 },
+    "dependents_count": { "type": "integer", "minimum": 0 },
+    "qualifying_children_under17": { "type": "integer", "minimum": 0 },
+    "child_tax_credit_eligibility_flags": { "type": "object" },
+    "estimated_payments_federal": { "type": "number", "minimum": 0 },
+    "estimated_payments_state": { "type": "number", "minimum": 0 },
+    "credits_other_total": { "type": "number", "minimum": 0 },
+    "user_notes": { "type": "string" }
+  },
+  "required": ["filing_status"],
+  "additionalProperties": false
+}

@@ -1,0 +1,14 @@
+{
+  "code": "PA",
+  "year": 2024,
+  "flat_rate": 0.0307,
+  "standard_deduction": {
+    "single": 0,
+    "mfj": 0,
+    "mfs": 0,
+    "hoh": 0
+  },
+  "notes": [
+    "Pennsylvania uses a flat income tax rate in this simplified model."
+  ]
+}
