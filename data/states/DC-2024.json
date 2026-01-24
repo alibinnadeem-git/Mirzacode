@@ -1,0 +1,51 @@
+{
+  "code": "DC",
+  "year": 2024,
+  "standard_deduction": {
+    "single": 15000,
+    "mfj": 24000,
+    "mfs": 15000,
+    "hoh": 22500
+  },
+  "brackets": {
+    "single": [
+      { "rate": 0.04, "up_to": 10000 },
+      { "rate": 0.06, "up_to": 40000 },
+      { "rate": 0.065, "up_to": 60000 },
+      { "rate": 0.085, "up_to": 250000 },
+      { "rate": 0.0925, "up_to": 500000 },
+      { "rate": 0.0975, "up_to": 1000000 },
+      { "rate": 0.1075, "up_to": null }
+    ],
+    "mfj": [
+      { "rate": 0.04, "up_to": 20000 },
+      { "rate": 0.06, "up_to": 80000 },
+      { "rate": 0.065, "up_to": 120000 },
+      { "rate": 0.085, "up_to": 250000 },
+      { "rate": 0.0925, "up_to": 500000 },
+      { "rate": 0.0975, "up_to": 1000000 },
+      { "rate": 0.1075, "up_to": null }
+    ],
+    "mfs": [
+      { "rate": 0.04, "up_to": 10000 },
+      { "rate": 0.06, "up_to": 40000 },
+      { "rate": 0.065, "up_to": 60000 },
+      { "rate": 0.085, "up_to": 250000 },
+      { "rate": 0.0925, "up_to": 500000 },
+      { "rate": 0.0975, "up_to": 1000000 },
+      { "rate": 0.1075, "up_to": null }
+    ],
+    "hoh": [
+      { "rate": 0.04, "up_to": 20000 },
+      { "rate": 0.06, "up_to": 80000 },
+      { "rate": 0.065, "up_to": 120000 },
+      { "rate": 0.085, "up_to": 250000 },
+      { "rate": 0.0925, "up_to": 500000 },
+      { "rate": 0.0975, "up_to": 1000000 },
+      { "rate": 0.1075, "up_to": null }
+    ]
+  },
+  "notes": [
+    "DC brackets are approximations for demo purposes."
+  ]
+}

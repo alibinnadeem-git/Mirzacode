@@ -1,0 +1,65 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "TaxCalculatorOutput",
+  "type": "object",
+  "properties": {
+    "year": { "type": "integer" },
+    "state": { "type": "string" },
+    "filing_status": { "type": "string" },
+    "federal": {
+      "type": "object",
+      "properties": {
+        "taxable_income": { "type": "number" },
+        "tax_before_credits": { "type": "number" },
+        "credits": { "type": "number" },
+        "tax_after_credits": { "type": "number" },
+        "payroll_taxes": { "type": "number" },
+        "total_federal": { "type": "number" }
+      },
+      "required": [
+        "taxable_income",
+        "tax_before_credits",
+        "credits",
+        "tax_after_credits",
+        "payroll_taxes",
+        "total_federal"
+      ]
+    },
+    "state_result": {
+      "type": "object",
+      "properties": {
+        "taxable_income": { "type": "number" },
+        "state_tax": { "type": "number" },
+        "state_credits": { "type": "number" },
+        "total_state": { "type": "number" }
+      },
+      "required": ["taxable_income", "state_tax", "state_credits", "total_state"]
+    },
+    "total_tax_liability": { "type": "number" },
+    "total_payments": { "type": "number" },
+    "refund_or_amount_due": { "type": "number" },
+    "breakdown": {
+      "type": "object",
+      "properties": {
+        "federal_income_tax": { "type": "number" },
+        "federal_payroll_tax": { "type": "number" },
+        "state_income_tax": { "type": "number" }
+      },
+      "required": ["federal_income_tax", "federal_payroll_tax", "state_income_tax"]
+    },
+    "notes": { "type": "array", "items": { "type": "string" } }
+  },
+  "required": [
+    "year",
+    "state",
+    "filing_status",
+    "federal",
+    "state_result",
+    "total_tax_liability",
+    "total_payments",
+    "refund_or_amount_due",
+    "breakdown",
+    "notes"
+  ],
+  "additionalProperties": false
+}

@@ -1,0 +1,63 @@
+{
+  "code": "CA",
+  "year": 2024,
+  "standard_deduction": {
+    "single": 5363,
+    "mfj": 10726,
+    "mfs": 5363,
+    "hoh": 10726
+  },
+  "brackets": {
+    "single": [
+      { "rate": 0.01, "up_to": 10412 },
+      { "rate": 0.02, "up_to": 24684 },
+      { "rate": 0.04, "up_to": 38959 },
+      { "rate": 0.06, "up_to": 54081 },
+      { "rate": 0.08, "up_to": 68350 },
+      { "rate": 0.093, "up_to": 349137 },
+      { "rate": 0.103, "up_to": 418961 },
+      { "rate": 0.113, "up_to": 698271 },
+      { "rate": 0.123, "up_to": 1000000 },
+      { "rate": 0.133, "up_to": null }
+    ],
+    "mfj": [
+      { "rate": 0.01, "up_to": 20824 },
+      { "rate": 0.02, "up_to": 49368 },
+      { "rate": 0.04, "up_to": 77918 },
+      { "rate": 0.06, "up_to": 108162 },
+      { "rate": 0.08, "up_to": 136700 },
+      { "rate": 0.093, "up_to": 698274 },
+      { "rate": 0.103, "up_to": 837922 },
+      { "rate": 0.113, "up_to": 1396542 },
+      { "rate": 0.123, "up_to": 2000000 },
+      { "rate": 0.133, "up_to": null }
+    ],
+    "mfs": [
+      { "rate": 0.01, "up_to": 10412 },
+      { "rate": 0.02, "up_to": 24684 },
+      { "rate": 0.04, "up_to": 38959 },
+      { "rate": 0.06, "up_to": 54081 },
+      { "rate": 0.08, "up_to": 68350 },
+      { "rate": 0.093, "up_to": 349137 },
+      { "rate": 0.103, "up_to": 418961 },
+      { "rate": 0.113, "up_to": 698271 },
+      { "rate": 0.123, "up_to": 1000000 },
+      { "rate": 0.133, "up_to": null }
+    ],
+    "hoh": [
+      { "rate": 0.01, "up_to": 20824 },
+      { "rate": 0.02, "up_to": 49368 },
+      { "rate": 0.04, "up_to": 63592 },
+      { "rate": 0.06, "up_to": 78714 },
+      { "rate": 0.08, "up_to": 92983 },
+      { "rate": 0.093, "up_to": 474301 },
+      { "rate": 0.103, "up_to": 568551 },
+      { "rate": 0.113, "up_to": 948602 },
+      { "rate": 0.123, "up_to": 1359076 },
+      { "rate": 0.133, "up_to": null }
+    ]
+  },
+  "notes": [
+    "California brackets are approximations for demo purposes."
+  ]
+}
